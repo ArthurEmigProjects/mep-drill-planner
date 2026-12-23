@@ -210,7 +210,7 @@ Repeat with the names from the row you are starting. Nav2 and MoveIt are large. 
 3. One duplex storey. Floor map from the architecture IFC. Prefer `gz sim -s` for the full pass, and open the GUI to look at a short stretch.
 4. Head-envelope feedback, then wall mounts, then a camera when perception needs a recorded image.
 
-The geometric report is the result. The Gazebo run is the check that the motion between those poses is watchable and stays clear of the services.
+The geometric report is the result. The Gazebo run is the check that the motion between those poses is watchable and stays clear of the structure that is present when the soffit is drilled.
 
 When `sim/ros2_ws` exists, `sim/README.md` should carry the two launch commands and point back here for the apt packages. The shape of those launches, from the design note:
 
