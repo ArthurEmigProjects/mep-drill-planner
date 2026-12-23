@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<robot name="mast_drill">
+  <!-- Same frames as models/mast_drill/model.sdf. Gazebo spawns the SDF. -->
+  <link name="base_link"/>
+  <link name="mast_link"/>
+  <link name="stage_x_link"/>
+  <link name="stage_y_link"/>
+  <link name="feed_link"/>
+  <link name="head_link"/>
+  <link name="drill_tip"/>
+
+  <joint name="mast_joint" type="prismatic">
+    <parent link="base_link"/>
+    <child link="mast_link"/>
+    <origin xyz="0 0 0.30" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="0" upper="3.0" effort="2000" velocity="0.4"/>
+  </joint>
+  <joint name="stage_x_joint" type="prismatic">
+    <parent link="mast_link"/>
+    <child link="stage_x_link"/>
+    <origin xyz="0 0 0.12" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.20" upper="0.20" effort="400" velocity="0.2"/>
+  </joint>
+  <joint name="stage_y_joint" type="prismatic">
+    <parent link="stage_x_link"/>
+    <child link="stage_y_link"/>
+    <origin xyz="0 0 0.04" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.20" upper="0.20" effort="400" velocity="0.2"/>
+  </joint>
+  <joint name="feed_joint" type="prismatic">
+    <parent link="stage_y_link"/>
+    <child link="feed_link"/>
+    <origin xyz="0 0 0.04" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="0" upper="0.04" effort="300" velocity="0.05"/>
+  </joint>
+  <joint name="head_fixed" type="fixed">
+    <parent link="feed_link"/>
+    <child link="head_link"/>
+    <origin xyz="0 0 0.05" rpy="0 0 0"/>
+  </joint>
+  <joint name="drill_tip_fixed" type="fixed">
+    <parent link="head_link"/>
+    <child link="drill_tip"/>
+    <origin xyz="0 0 0.10" rpy="0 0 0"/>
+  </joint>
+</robot>

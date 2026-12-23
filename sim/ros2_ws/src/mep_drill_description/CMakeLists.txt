@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.8)
+project(mep_drill_description)
+
+find_package(ament_cmake REQUIRED)
+
+install(DIRECTORY models urdf
+  DESTINATION share/${PROJECT_NAME}
+)
+
+ament_package()

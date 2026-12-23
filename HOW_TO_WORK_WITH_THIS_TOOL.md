@@ -177,6 +177,16 @@ python -m src.ifc_drawings examples/zenodo-duplex-piping.ifc --obstacles example
 
 Repeat `--obstacles` for each extra IFC. The page’s **For clashes** ticks are the same idea.
 
+## Score a soffit drill
+
+The hangers above are a finished-building check. Drilling happens earlier, before ducts and false ceilings are installed. From the repo root, with the virtualenv active:
+
+```bash
+python -m src.sim_scene --scene concrete_bay --out examples/out/concrete-bay-drill-targets.json
+```
+
+That writes a geometric report beside the targets. Gazebo launch commands are in [sim/README.md](sim/README.md). The simulation shell does not use this virtualenv.
+
 ## What this pass does not do
 
 Edge distance from a slab or beam is not checked yet. A move you make by hand does not repeat the clash test. The catalogue does not cover every size in the sample models, so some runs get no hanger. The viewer needs a network connection the first time it opens.

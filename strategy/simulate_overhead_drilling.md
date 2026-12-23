@@ -187,15 +187,16 @@ ROS stays out of the planner's virtualenv. The how-to page remains a Python prog
 
 | Path | What it is |
 | --- | --- |
-| `src/sim_scene.py` (when built) | Ray, structural primitives, stances, geometric outcomes. Importable by `tests/`. |
-| `sim/ros2_ws/src/mep_drill_description` | URDF, the mast robot, `ros2_control` transmissions. |
-| `sim/ros2_ws/src/mep_drill_gazebo` | Concrete bay world, empty room, `ros_gz` bridge, marker spawner. |
-| `sim/ros2_ws/src/mep_drill_mission` | Target file in, Nav2 and MoveIt calls, report out. |
+| `src/sim_scene.py` | Ray, structural primitives, stances, geometric outcomes. Importable by `tests/`. |
+| `sim/ros2_ws/src/mep_drill_description` | SDF and URDF of the mast robot. |
+| `sim/ros2_ws/src/mep_drill_gazebo` | Concrete bay world, `ros_gz` bridge, launch files. |
+| `sim/ros2_ws/src/mep_drill_mission` | Target file in, drill cycle, report out. |
 | `examples/out/*-drill-report.json` | Local, gitignored, same as the other outputs. |
+| `sim/README.md` | How to score a scene and launch Gazebo. |
 
-`sim/ros2_ws` is built with `colcon` on Ubuntu 24.04 after Jazzy is sourced. A short `sim/README.md` at the time the workspace appears is the place for the apt packages and the launch command. Until those packages exist, this note is the spec.
+`sim/ros2_ws` is built with `colcon` on Ubuntu 24.04 after Jazzy is sourced. One launch runs the concrete bay. A second launch takes a target file and a world exported from one storey. `use_sim_time` is on. `gui:=false` is the headless replay; the GUI is there to watch the bay.
 
-Launch shape, when it exists: one launch for the concrete bay with five hand-written targets, and one launch that takes a target file exported from a storey. `use_sim_time` is on. The server-only `gz sim` run is there for a headless replay; the GUI is there to watch the bay.
+Nav2, MoveIt, and `ros2_control` remain the planned controllers. Until those packages are installed, the sequencer drives the Gazebo DiffDrive and joint-position plugins directly.
 
 ## Order of work
 

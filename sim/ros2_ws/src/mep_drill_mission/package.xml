@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>mep_drill_mission</name>
+  <version>0.1.0</version>
+  <description>Python sequencer that visits soffit-drill targets and writes a report.</description>
+  <maintainer email="dev@example.com">mep-drill-planner</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

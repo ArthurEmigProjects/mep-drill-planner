@@ -21,10 +21,10 @@ Turn an MEP IFC model into a list of ceiling anchor / drill points that a constr
 | **8. Local page** | Done | `python -m src.ui` picks a sample or an upload, ticks other files for clashes, and lists anchor points and mounting points (regular, moved, unresolved clash) |
 | **9. 3D viewer** | Done | [That Open](https://github.com/ThatOpen/engine_components) view on the page and in its own window. Orbit and plan, perspective and orthographic, category and storey filters, category colors, fade, and section cuts. The hanger IFC is its own model: show or hide it, and filter clear / moved / clash and sanitary / heating-cooling / ventilation |
 | **10. Edge distance** | Not started | How far a drill sits from a slab or beam edge. Spacing and rod clashes are in step 6 |
-| **11. ROS 2 sim** | Not started | Mobile base + arm visits points (e.g. Gazebo / Jazzy) |
+| **11. ROS 2 sim** | Started | Soffit-drill stage: `python -m src.sim_scene` scores holes on the bare structure. Gazebo runs the mast drill in a concrete bay and on one duplex storey. See [sim/README.md](sim/README.md) |
 | **12. Perception** | Later | PyImageSearch / CV: verify as-built holes from site photos |
 
-**Current focus:** edge distance from the structure, then the ROS 2 simulation.
+**Current focus:** edge distance from the structure. The ROS 2 drill simulation has a geometric score and a first Gazebo cycle.
 
 ## Quick start
 
@@ -69,7 +69,7 @@ python -m src.extract_anchor_points --demo --out examples/out/points.json
 |-----------|--------|------|
 | **v0.1** | Done | IFC → points JSON on public MEP samples (schema-safe extractor) |
 | **v0.2** | Done | Catalogue pitch and clash correction, risers on walls, extra IFCs in the clash check, local page, clash PDF, 3D viewer with a hanger model |
-| **v0.3** | Next | Edge-distance rules, then ROS 2 Jazzy sim: mobile base + arm visits points |
+| **v0.3** | Next | Edge-distance rules. ROS 2 Jazzy sim of the soffit-drill stage is underway |
 | **later** | Planned | Perception / PyImageSearch: verify as-built holes from site photos |
 
 ## Sample IFC sources

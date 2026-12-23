@@ -1,0 +1,321 @@
+{
+  "frame_id": "map",
+  "origin_shift_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "construction_stage": "soffit_drill",
+  "scene": "concrete_bay",
+  "source": "concrete_bay",
+  "mode": "drill",
+  "targets": [
+    {
+      "id": "M-0001",
+      "run_id": "R-0001",
+      "mount": "ceiling",
+      "service_point_m": [
+        2.0,
+        1.8,
+        2.4
+      ],
+      "hole_m": [
+        2.0,
+        1.8,
+        3.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "substrate": "concrete",
+      "hole_depth_m": 0.027,
+      "bit_diameter_m": 0.01,
+      "stance_m": {
+        "x": 2.0,
+        "y": 1.8,
+        "yaw": 0.0
+      },
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "geometric_outcome": "drilled"
+    },
+    {
+      "id": "M-0002",
+      "run_id": "R-0001",
+      "mount": "ceiling",
+      "service_point_m": [
+        3.4,
+        1.8,
+        2.4
+      ],
+      "hole_m": [
+        3.4,
+        1.8,
+        3.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "substrate": "concrete",
+      "hole_depth_m": 0.027,
+      "bit_diameter_m": 0.01,
+      "stance_m": {
+        "x": 3.4,
+        "y": 1.8,
+        "yaw": 0.0
+      },
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "geometric_outcome": "drilled"
+    },
+    {
+      "id": "M-0003",
+      "run_id": "R-0001",
+      "mount": "ceiling",
+      "service_point_m": [
+        4.8,
+        1.8,
+        2.4
+      ],
+      "hole_m": [
+        4.8,
+        1.8,
+        3.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "substrate": "concrete",
+      "hole_depth_m": 0.027,
+      "bit_diameter_m": 0.01,
+      "stance_m": {
+        "x": 4.8,
+        "y": 1.8,
+        "yaw": 0.0
+      },
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "geometric_outcome": "drilled"
+    },
+    {
+      "id": "M-0004",
+      "run_id": "R-0002",
+      "mount": "ceiling",
+      "service_point_m": [
+        2.0,
+        4.2,
+        2.4
+      ],
+      "hole_m": [
+        2.0,
+        4.2,
+        3.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "substrate": "concrete",
+      "hole_depth_m": 0.027,
+      "bit_diameter_m": 0.01,
+      "stance_m": {
+        "x": 2.0,
+        "y": 4.2,
+        "yaw": 0.0
+      },
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "geometric_outcome": "drilled"
+    },
+    {
+      "id": "M-0005",
+      "run_id": "R-0002",
+      "mount": "ceiling",
+      "service_point_m": [
+        4.8,
+        4.2,
+        2.4
+      ],
+      "hole_m": [
+        4.8,
+        4.2,
+        3.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "substrate": "concrete",
+      "hole_depth_m": 0.027,
+      "bit_diameter_m": 0.01,
+      "stance_m": {
+        "x": 4.8,
+        "y": 4.2,
+        "yaw": 0.0
+      },
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "geometric_outcome": "drilled"
+    }
+  ],
+  "results": [
+    {
+      "id": "M-0001",
+      "run_id": "R-0001",
+      "outcome": "drilled",
+      "substrate": "concrete",
+      "stance_m": {
+        "x": 2.0,
+        "y": 1.8,
+        "yaw": 0.0
+      },
+      "hole_m": [
+        2.0,
+        1.8,
+        3.0
+      ],
+      "service_point_m": [
+        2.0,
+        1.8,
+        2.4
+      ],
+      "tip_error_m": 0.0,
+      "axis_error_deg": 0.0,
+      "head_collisions": [],
+      "sim_time_s": 0.0,
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "host_id": "bay-slab"
+    },
+    {
+      "id": "M-0002",
+      "run_id": "R-0001",
+      "outcome": "drilled",
+      "substrate": "concrete",
+      "stance_m": {
+        "x": 3.4,
+        "y": 1.8,
+        "yaw": 0.0
+      },
+      "hole_m": [
+        3.4,
+        1.8,
+        3.0
+      ],
+      "service_point_m": [
+        3.4,
+        1.8,
+        2.4
+      ],
+      "tip_error_m": 0.0,
+      "axis_error_deg": 0.0,
+      "head_collisions": [],
+      "sim_time_s": 0.0,
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "host_id": "bay-slab"
+    },
+    {
+      "id": "M-0003",
+      "run_id": "R-0001",
+      "outcome": "drilled",
+      "substrate": "concrete",
+      "stance_m": {
+        "x": 4.8,
+        "y": 1.8,
+        "yaw": 0.0
+      },
+      "hole_m": [
+        4.8,
+        1.8,
+        3.0
+      ],
+      "service_point_m": [
+        4.8,
+        1.8,
+        2.4
+      ],
+      "tip_error_m": 0.0,
+      "axis_error_deg": 0.0,
+      "head_collisions": [],
+      "sim_time_s": 0.0,
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "host_id": "bay-slab"
+    },
+    {
+      "id": "M-0004",
+      "run_id": "R-0002",
+      "outcome": "drilled",
+      "substrate": "concrete",
+      "stance_m": {
+        "x": 2.0,
+        "y": 4.2,
+        "yaw": 0.0
+      },
+      "hole_m": [
+        2.0,
+        4.2,
+        3.0
+      ],
+      "service_point_m": [
+        2.0,
+        4.2,
+        2.4
+      ],
+      "tip_error_m": 0.0,
+      "axis_error_deg": 0.0,
+      "head_collisions": [],
+      "sim_time_s": 0.0,
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "host_id": "bay-slab"
+    },
+    {
+      "id": "M-0005",
+      "run_id": "R-0002",
+      "outcome": "drilled",
+      "substrate": "concrete",
+      "stance_m": {
+        "x": 4.8,
+        "y": 4.2,
+        "yaw": 0.0
+      },
+      "hole_m": [
+        4.8,
+        4.2,
+        3.0
+      ],
+      "service_point_m": [
+        4.8,
+        4.2,
+        2.4
+      ],
+      "tip_error_m": 0.0,
+      "axis_error_deg": 0.0,
+      "head_collisions": [],
+      "sim_time_s": 0.0,
+      "mast_m": 2.1,
+      "stage_x_m": 0.0,
+      "stage_y_m": 0.0,
+      "host_id": "bay-slab"
+    }
+  ]
+}

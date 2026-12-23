@@ -14,7 +14,8 @@ Checked on 22 Nov 2026: Ubuntu 24.04.5 LTS, kernel 7.0.0-43-generic, ROS 2 Jazzy
 | ROS 2 | Jazzy desktop at `/opt/ros/jazzy`. `~/.bashrc` sources it, then `~/ros2_ws/install/setup.bash` |
 | `~/ros2_ws` | Personal tutorial packages (`my_py_pkg`, `turtle_sample_task`, and others). Leave them there |
 | `colcon` | Installed (`ros-dev-tools`) |
-| Gazebo, Nav2, MoveIt, `ros2_control` | Not installed |
+| Gazebo Harmonic, `ros_gz`, xacro | Installed |
+| Nav2, MoveIt, `ros2_control` | Not installed |
 | Planner | Python 3.12 venv in this repo (`.venv`). It stays a separate program from ROS |
 
 Two shells, two jobs. The planner shell has `.venv` active and never sources ROS. The simulation shell has Jazzy sourced and never activates `.venv`. They meet through the target file the design note describes (`examples/out/`, gitignored).
@@ -232,4 +233,4 @@ Crop to one storey in Gazebo. A few hundred points in one physics run is the cas
 - The planner still runs with `.venv` and `python -m src.ui`, in a shell that has not sourced the drill workspace.
 - `~/ros2_ws` still builds on its own.
 
-After that, the next file to write is the exporter in `src/`, not another simulator package.
+The exporter is `src/sim_scene.py`. Launch commands for the drill workspace are in [sim/README.md](../sim/README.md).
